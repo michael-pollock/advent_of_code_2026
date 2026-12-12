@@ -5,11 +5,11 @@
 /// ```
 /// use advent_2026::days::day01::day_one;
 ///
-/// let result = day_one("sample input");
+/// let result = day_one("file_path");
 /// assert_eq!(result, "day_one");
 /// ```
 
-pub fn day_one(_input: &str) -> String {
+pub fn day_one(file_path: &str) -> String {
     // Placeholder logic returning the function name
     String::from("day_one")
 }
